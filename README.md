@@ -39,6 +39,8 @@ npm install
 npm run tauri dev      # or: npm run tauri build
 ```
 
+`npm run tauri build` puts the installers in `src-tauri/target/release/bundle/` (`nsis` and `msi`). The first build may download NSIS and WiX.
+
 `npm test` runs the pay calculation tests (`test/calc.test.js`, Node.js only).
 
 All rates, supplements and bonus amounts start at zero (the employer fee factor starts at 1). Set them under *Inställningar*; invoice details are entered on the invoice page.
